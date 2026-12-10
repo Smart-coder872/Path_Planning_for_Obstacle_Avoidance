@@ -167,6 +167,7 @@
                 <li>(<b>In Progress</b>) Implement the actual D*Lite code based on the pseudo code</li>
                 <li>(<b>In Progress</b>) Test D*Lite code</li>
             </ul>
+    </div>
     <button class="accordion">Risks</button>
     <div class="panel">
             <ul>
@@ -210,6 +211,7 @@
                 <li><a href="https://cdn.aaai.org/AAAI/2002/AAAI02-072.pdf">D*Lite</a></li>
                 <li><a href="https://theory.stanford.edu/~amitp/GameProgramming/Heuristics.html">Heuristics for Path Planning</a></li>
             </ul>
+    </div>
     <button class="accordion">Implementation Resources</button>
     <div class="panel">
         <ul>
@@ -219,11 +221,29 @@
             <li><a href="https://www.w3schools.com/python/ref_module_bisect.asp">Bisect W3Schools Tutorial</a></li>
                 <li><a href="https://www.w3schools.com/python/ref_list_index.asp">List Index Function</a></li>
             </ul>
+    </div>
     <button class="accordion">Website Resources</button>
     <div class="panel">
             <ul>
                 <li><a href="https://www.w3schools.com/html/html_lists_unordered.asp">HTML Bullet Points</a></li>
                 <li><a href="https://www.w3schools.com/html/html_links.asp">HTML Links</a></li>
-            </ul>            
+            </ul>
+    </div>
+<script>
+var acc = document.getElementsByClassName("accordion");
+var i;
+
+for (i = 0; i < acc.length; i++) {
+  acc[i].addEventListener("click", function() {
+    this.classList.toggle("active");
+    var panel = this.nextElementSibling;
+    if (panel.style.display === "block") {
+      panel.style.display = "none";
+    } else {
+      panel.style.display = "block";
+    }
+  });
+}
+</script>            
 </body>
 </html>
