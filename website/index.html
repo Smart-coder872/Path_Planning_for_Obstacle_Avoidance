@@ -1,0 +1,169 @@
+<html>
+<head>
+<title>Page Title</title>
+</head>
+<body>
+<h1>Overview</h1>
+    <h2>What is Path Planning?</h2>
+
+
+        <h3>D * Lite</h3>
+
+        <h3>RRT</h3>
+
+    <h2>Project Goals</h2>
+        <h3>MVP</h3>
+            <ul>
+                <li>Simulate avoidance with one path planning
+                    algorithm for a ground vehicle given an simple trajectory.</li>
+            </ul>
+        <h3>Stretch Goals</h3>
+            <ul>
+                <li>Simulate avoidance with one path planning
+                    algorithm for a ground vehicle given a complex trajectory.</li>
+                <li>Simulate avoidance of multiple path planning
+                    algorithms for an ground given a simple trajectory
+                    and compare the performance of each of the algorithms.</li>
+            </ul>
+        <h3>Super Stretch Goals</h3>
+            <ul>
+                <li>Implement the ground obstacle avoidance model on one of the neatos and evaluate performance</li>
+                <li>Simulate avoidance on both a ground vehicle and an aerial vehicle</li>
+                <li>Implement with Ardupilot and compare differences in performance</li>
+            </ul>
+<h1>Demo</h1>
+    <p>Coming soon</p>
+<h1>Ethics</h1>
+    <p>Coming soon</p>
+<h1>Milestone 1</h1>
+    <h2>Milestone Goals</h2>
+        <ul>
+            <li>Setup initial files and structure and ensure there are no stuck points</li>
+            <li>Start with 2-3 algorithms to plan to compare and implement at least one of them</li>
+            <li>Implement at least one of the algorithms</li>
+        </ul>
+    <h2>Progress</h2>
+        <p>I have completed most of the setup but am I bit behind where I want to be.
+            However, I do still feel good about my progress. I found the path planning
+            source on the course website, <a href="https://github.com/comprobo25/recitation_examples/tree/main/path_planning">path planning</a>,
+            to be helpful as a starting point for implementing the path planning algorithms. From literature, I had 
+            investigated Dijkstra's, A*, D*, D* Lite, LPA*, RRT, HIPP, and C* (using star instead
+            of the asteriks symbol for markdown). In terms of choosing algorithms to focus on, I decided on D* Lite,
+            RRT*, and C*. The decision for D* Lite was based on the fact that some of these algorithms are
+            designed as modified, more efficient versions of older, more established algorithms. For example, the derivation
+            for D* Lite and LPA* is Dijkstra's → A* → D* → D* Lite and LPA*. The main difference between
+            D* Lite and LPA* is that D* Lite, like most of these algorithms, searches from the end point while LPA*
+            searches from the start point. To build a foundational place to start from and requiring less lines of codce, I decided
+            to start with implementing D* Lite as one of the inital algorithms. Additionally, I chose RRT* and C* over HIPP
+            for now since these are more established and have more information available. However, I might revisit HIPP later. </p>
+
+    <h2>Repo and Package Setup</h2>
+        <ul>
+                <li>(<b>Completed</b>) Create repo and remote add</li>
+                <li>(<b>Completed</b>) Setup and build ROS2 package for planning and control</li>
+                <li>(<b>Completed</b>) Add .gitignore</li>
+                <li>(<b>Completed</b>) Create a planning node and a control node and add to setup.py</li>
+                <li>(<b>Completed</b>) Create requirements.txt file and add dependencies</li>
+                <li>(<b>Not started</b>) Fill out the package description and licence to-dos in setup.py: I deprioritized this for now to focus on the areas of the project that could potentially have stuck points</li>
+                <li>(<b>Not started</b>) Setup publishing and subscription between nodes: I deprioritized this since I feel relatively familar with this process and to focus on testing the algorithms</li>
+        </ul>
+
+    <h2>Algorithm Setup</h2>
+        <ul>
+                <li>(<b>Completed</b>) Decide on 2-3 algorithms as a starting place</li>
+                <li>(<b>Completed</b>) Setup planning algorithms folder and create a file for each of the algorithms</li>
+                <li>(<b>Completed</b>) Conduct literature research for each of the algorithms</li>
+                <li>(<b>Completed</b>) Write psuedocode for RRT</li>
+                <li>(<b>Completed</b>) Write psuedocode for D*Lite</li>
+        </ul>
+    
+    <h2>Risks</h2>
+        <ul>
+            <li><b>Implementing C Star</b>: Because this algorithm is still experimental, it may be more difficult to implement. I plan to prioritize the algorithms in order from most information to least information.</li>
+            <li><b>Closed Loop System/Reactive Algorithms</b>: While this is exciting to me, I'm not entirely sure how to go about this.</li>
+        </ul>
+
+    <h2>MVP Updates</h2>
+        <ul>
+            <li>To be on the safe side, I have updated my MVP to account for only one of the algorithms.</li>
+        </ul>
+
+<h1>Milestone 2</h1>
+    <h2>Milestone Goals</h2>
+        <ul>
+            <li>Wrap up the in progress algorithm setup tasks</li>
+            <li>Write psuedocode for D*Lite and RRT</li>
+            <li>Implement D*Lite and RRT</li>
+            <li>Write tests for both algorithms</li>
+        </ul>
+    <h2>Progress</h2>    
+        <p>I have pivoted from C* for now as this has been a signfigant stuck point since this algorithm
+            is still in the research stage. I also wanted to prioritize getting the setup working. In terms of
+            ROS2 nodes and the simulator, I am intentionally setting them up in a modular way so that I can easily
+            incorporate the stretch goals. I have gotten most of the algorithmic implementation done and just need
+            to research cost functions as well as how to create the map.</p>
+    <h2>ROS 2 Implementation</h2>
+            <ul>
+                <li>(<b>Not Started</b>) Import path planning files</li>
+                <li>(<b>TBD</b>) Write psuedocode for both ros nodes</li>
+                <li>(<b>TBD</b>) Write actual code for both nodes</li>
+                <li>(<b>TBD</b>) Test nodes</li>
+            </ul>
+
+    <h2>Algorithm Implementation</h2>
+            <ul>
+                <li>(<b>Completed</b>) Implement the actual RRT code based on the pseudo code</li>
+                <li>(<b>In Progress</b>) Test RRT code</li>
+                <li>(<b>In Progress</b>) Implement the actual D*Lite code based on the pseudo code</li>
+                <li>(<b>In Progress</b>) Test D*Lite code</li>
+            </ul>
+    <h2>Risks</h2>
+            <ul>
+                <li><b>Testing</b>: This is the area where I have the most work to do.
+                    I am trying to figure out the best way to balance this vs the rest
+                    of the implementation.</li>
+                <li><b>Interactive Feature</b>: I hope to implement a feature where users
+                    can place obstacles on the simulated map while the algorithm is running.
+                    However, this could potentially overscope the project.</li>
+            </ul>
+    <h2>MVP Updates</h2>
+            <ul>
+                <li>I almost have 2 algorithms implemented and am updating my MVP accordingly.</li>
+            </ul>
+            
+<h1>Citation</h1>
+    <h2>Borrowed Code</h2>
+        <p>For the RRT implementation, I adapted code from </p>
+    <h2>AI Usage</h2>
+        <p>I used Perplexity to assist with my understanding of using
+            bisect for the Pred() and Succ() functions in D*Lite. My prompt
+            was "What is an example of using bisect in Python for an algorithmic
+            predecessor function, such as Pred(s)? What about a successor function such
+            as Succ(s)?". I then clicked on the link provided in the response, 
+            <li><a href="https://ae.iti.kit.edu/download/swalzer/2026-advanced-data-structures/predecessor-FT-and-vEB.pdf">results</a></li>, and
+            came up with my own implementation from there.</p>
+<h1>Resources</h1>
+    <h2>Path Planning Resources</h2>
+            <ul>
+                <li><a href="A comprehensive review of path planning algorithms for autonomous navigation - ScienceDirect">Path Planning Survey</a></li>
+                <li><a href="Informative Path Planning for Autonomous Mapping of Unknown Non-Convex Environments: Design, Benchmarking, and Validation">HIPP for Unknown Environments</a></li>
+                <li><a href="https://dibyendu-biswas.medium.com/d-d-lite-lpa-e7483779a7ca ">Comparing A* and LPA*</a></li>
+                <li><a href="https://arxiv.org/pdf/2505.13782">C*</a></li>
+                <li><a href="https://cdn.aaai.org/AAAI/2002/AAAI02-072.pdf">D*Lite</a></li>
+                <li><a href="https://theory.stanford.edu/~amitp/GameProgramming/Heuristics.html">Heuristics for Path Planning</a></li>
+            </ul>
+    <h2>Implementation Resources</h2>
+            <ul>
+                <li><a href="https://docs.python.org/3/library/heapq.html">Heapq Official Documentation</a></li>
+                <li><a href="https://www.w3schools.com/python/ref_module_heapq.asp">Heapq W3Schools Tutorial</a></li>
+                <li><a href="https://docs.python.org/3/library/bisect.html">Bisect Official Documentation</a></li>
+                <li><a href="https://www.w3schools.com/python/ref_module_bisect.asp">Bisect W3Schools Tutorial</a></li>
+                <li><a href="https://www.w3schools.com/python/ref_list_index.asp">List Index Function</a></li>
+            </ul>
+    <h2>Website Resources</h2>
+            <ul>
+                <li><a href="https://www.w3schools.com/html/html_lists_unordered.asp">HTML Bullet Points</a></li>
+                <li><a href="https://www.w3schools.com/html/html_links.asp">HTML Links</a></li>
+            </ul>            
+</body>
+</html>
