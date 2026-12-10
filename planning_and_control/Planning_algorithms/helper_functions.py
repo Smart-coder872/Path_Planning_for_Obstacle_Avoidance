@@ -1,7 +1,6 @@
 import math
 
 # Helper functions
-
 def calc_distance(p_1, p_2):
     """
     Calculates distance between two points.
