@@ -32,15 +32,40 @@
     <button class="accordion">What is Path Planning?</button>
     <div class="panel">
       <p>Path planning is the algorithmic process of finding pathway between a specified start point
-        and a goal point. This process is often used in both robotics applications and game development.
-        The goal of this project was to investigate how path planning can be applied to navigate real-time
-        obstacle aviodance.</p>
-
-        <h3>D * Lite</h3>
-
-        <h3>RRT</h3>
+        and a goal point. This process is often used in both robotics applications and game development. There are several concepts important 
+        to exploring path planning algorithms.</p>
+        <ul>
+            <li><b>Tree/Path</b>:</li>
+            <li><b>Node/Vertex</b>:</li>
+            <li><b>Map</b>:</li>
+            <li><b>Grid</b>:</li>
+            <li><b>Heuristic Function</b>:</li>
+            <li><b>Cost Function</b>:</li>
+            <li><b>Exploratory vs Greedy Algorithms</b>:</li>
+            <li><b>Open vs Closed Loop</b>:</li>
+            <li><b>Reactive Algorithms</b>: </li>
+        </ul>
     </div>
-    
+
+    <button class="accordion">About This Project</button>
+    <div class="panel">
+      <p>The goal of this project was to investigate how path planning can be applied to navigate real-time
+        obstacle aviodance. Two algorithms are implemented and run from a file that plots each of the results.
+        As a stretch goal, these algorithms will be implemented in ROS2 with a planning node for the algorithms
+        and a control node for cmd velocities.</p>
+      <h2>Algorithms Investigated</h2>
+        <ul>
+            <li><b>RRT*</b>:This algorithm stands for <strong>Optimal</strong> Rapidly Exploring Random Trees. It builds off of RRT which is
+                            Rapidly Exploring Random Trees.  </li>
+            <li><b>D*Lite</b>:</li>
+        </ul>
+
+    </div>
+        <button class="accordion">Motivation</button>
+    <div class="panel">
+      <p></p>
+
+    </div>
     <button class="accordion">Project Goals</button>
     <div class="panel">
         <h3>MVP</h3>
@@ -198,7 +223,8 @@
             predecessor function, such as Pred(s)? What about a successor function such
             as Succ(s)?". I then clicked on the link provided in the response, 
             <a href="https://ae.iti.kit.edu/download/swalzer/2026-advanced-data-structures/predecessor-FT-and-vEB.pdf">results</a>, and
-            came up with my own implementation from there.</p>
+            came up with my own implementation from there. Update: I have actually found that
+            creating a custom function called neighbors() ended up being more reliable</p>
     </div>
 <h1>Resources</h1>
     <button class="accordion">Path Planning Resources</button>
@@ -219,7 +245,11 @@
             <li><a href="https://www.w3schools.com/python/ref_module_heapq.asp">Heapq W3Schools Tutorial</a></li>
             <li><a href="https://docs.python.org/3/library/bisect.html">Bisect Official Documentation</a></li>
             <li><a href="https://www.w3schools.com/python/ref_module_bisect.asp">Bisect W3Schools Tutorial</a></li>
-                <li><a href="https://www.w3schools.com/python/ref_list_index.asp">List Index Function</a></li>
+            <li><a href="https://www.w3schools.com/python/ref_list_index.asp">List Index Function</a></li>
+            <li><a href="https://www.geeksforgeeks.org/python/difference-between-yield-and-return-in-python/">Yield vs Return in Functions</a></li>
+            <li><a href="https://www.geeksforgeeks.org/python/python-set-function/"> Python Set Function</a></li>
+            <li><a href="https://www.w3schools.com/python/ref_string_find.asp"> Python Find Function</a></li>
+            <li><a href=https://www.w3schools.com/python/python_lambda.asp"> Python Lambda</a></li>
             </ul>
     </div>
     <button class="accordion">Website Resources</button>
@@ -229,6 +259,7 @@
                 <li><a href="https://www.w3schools.com/html/html_links.asp">HTML Links</a></li>
             </ul>
     </div>
+
 <script>
 var acc = document.getElementsByClassName("accordion");
 var i;
@@ -245,5 +276,6 @@ for (i = 0; i < acc.length; i++) {
   });
 }
 </script>            
+
 </body>
 </html>
