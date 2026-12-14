@@ -45,7 +45,7 @@
         and a goal point. This process is often used in both robotics applications and game development.
         In terms of robotics, path planning is used for autonomous navigation and obstacle aviodance.
         There are several concepts important to understanding path planning algorithms.</p>
-      <img src="path_planning.png" alt="Path Planning" class="image-right" width="500" height="333">
+      <img src="path_planning.png" alt="Path Planning" class="image-left" width="500" height="400">
         <ul>
             <li><b>Node/Vertex</b>: A connection point between mulitple paths</li>
             <li><b>Tree</b>: The set of nodes and paths that make up the final trajectory as well as the potential paths considered along the way</li>
@@ -73,18 +73,21 @@
         obstacle aviodance. Two algorithms are implemented and run from a file that plots each of the results.
         As a stretch goal, these algorithms will be implemented in ROS2 with a planning node for the algorithms
         and a control node for cmd velocities.</p>
-        <img src="Placeholder Image.jpg" alt="System Overview" width="500" height="333">
+        <img src="Placeholder Image.jpg" alt="System Overview" class="image-left" width="500" height="333">
       <h2>Algorithms Investigated</h2>
         <ul>
-            <img src="rrt_star.png" alt="RRT Star" width="500" height="333">
             <li><b>RRT*</b>:This algorithm stands for <strong>Optimal</strong> Rapidly Exploring Random Trees. It builds off of RRT which is
                             Rapidly Exploring Random Trees by recalculating the tree as new samples are added and estimating path cost more
-                            accurately as it runs. This is a sampling-based algorithm that is more on the exploratory side. </li>
+                            accurately as it runs. This is a sampling-based algorithm that is more on the exploratory side. 
+                        <img src="rrt_star.png" alt="RRT Star" class="image-left" width="500" height="333">
+                        </li>
             
-            <img src="Placeholder Image.jpg" alt="D Star Lite" width="500" height="333">
             <li><b>D*Lite</b>: This is an incremental graph-based algorithm. It searches backward from the goal unlike most graph-based
                                algorithms. When the robot senses a new obstacle it updates its existing plan instead of replanning
-                               from scratch unlike A*.</li>
+                               from scratch unlike A*.
+                            <img src="Placeholder Image.jpg" alt="D Star Lite" width="500" height="333">
+                            </li>
+            
         </ul>
     </div>
         <button class="accordion">Motivation</button>
@@ -310,6 +313,7 @@
                 <li><a href="https://www.w3schools.com/html/html_lists_unordered.asp">HTML Bullet Points</a></li>
                 <li><a href="https://www.w3schools.com/html/html_links.asp">HTML Links</a></li>
                 <li><a href="https://www.w3schools.com/html/html_images.asp">HTML Image</a></li>
+                <li><a href="https://www.w3schools.com/html/html_images.asp">HTML Dropdown Buttons</a></li>
             </ul>
     </div>
     <button class="accordion">Images</button>
