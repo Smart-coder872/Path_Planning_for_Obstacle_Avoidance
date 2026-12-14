@@ -63,11 +63,15 @@
         obstacle aviodance. Two algorithms are implemented and run from a file that plots each of the results.
         As a stretch goal, these algorithms will be implemented in ROS2 with a planning node for the algorithms
         and a control node for cmd velocities.</p>
+        <img src="docs/Placeholder Image.jpg" alt="System Overview" width="500" height="333">
       <h2>Algorithms Investigated</h2>
         <ul>
             <li><b>RRT*</b>:This algorithm stands for <strong>Optimal</strong> Rapidly Exploring Random Trees. It builds off of RRT which is
-                            Rapidly Exploring Random Trees. This is a sampling-based algorithm that is more on the exploratory side. </li>
-            <li><b>D*Lite</b>: This is a graph-based algorithm that is more on the greedy side.</li>
+                            Rapidly Exploring Random Trees by recalculating the tree as new samples are added and estimating path cost more
+                            accurately as it runs. This is a sampling-based algorithm that is more on the exploratory side. </li>
+            <li><b>D*Lite</b>: This is an incremental graph-based algorithm. It searches backward from the goal unlike most graph-based
+                               algorithms. When the robot senses a new obstacle it repairs its existing solution instead of replanning
+                               from scratch unlike A*. This makes it a good fit for online planning.</li>
         </ul>
         <img src="docs/Placeholder Image.jpg" alt="RRT*" width="500" height="333">
         <img src="docs/Placeholder Image.jpg" alt="D*Lite" width="500" height="333">
