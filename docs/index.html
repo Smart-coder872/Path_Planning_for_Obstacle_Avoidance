@@ -1,6 +1,6 @@
 <html>
 <head>
-<title>Page Title</title>
+<title>Path Planning</title>
 <style>
 .accordion {
   background-color: #eee;
@@ -32,20 +32,28 @@
     <button class="accordion">What is Path Planning?</button>
     <div class="panel">
       <p>Path planning is the algorithmic process of finding pathway between a specified start point
-        and a goal point. This process is often used in both robotics applications and game development. There are several concepts important 
-        to exploring path planning algorithms.</p>
+        and a goal point. This process is often used in both robotics applications and game development.
+        In terms of robotics, path planning is used for autonomous navigation and obstacle aviodance.
+        There are several concepts important to understanding path planning algorithms.</p>
       <img src="docs/Placeholder Image.jpg" alt="Path Planning" width="500" height="333">
         <ul>
-            <li><b>Tree/Path</b>:</li>
-            <li><b>Node/Vertex</b>:</li>
-            <li><b>Map</b>:</li>
-            <li><b>Grid</b>:</li>
-            <li><b>Heuristic Function</b>:</li>
-            <li><b>Cost Function</b>:</li>
-            <li><b>Exploratory vs Greedy Algorithms</b>:</li>
-            <li><b>Open vs Closed Loop</b>:</li>
-            <li><b>Reactive Algorithms</b>: </li>
-            <li><b>Sampling vs Graph Based Algorithms</b>:</li>
+            <li><b>Node/Vertex</b>: A connection point between mulitple paths</li>
+            <li><b>Tree</b>: The set of nodes and paths that make up the final trajectory as well as the potential paths considered along the way</li>
+            <li><b>Map</b>: A plotted representation of the environment or area of interest</li>
+            <li><b>Occupancy Grid Map</b>: A type of map that is generally 2D and divided into equal cells, each storing the probability that something occupies it</li>
+            <li><b>Topological Map</b>: A type of map that represents an environment as a graph of distinct places (nodes) and the connections between them (paths), rather than as precise geometry</li>
+            <li><b>Heuristic Function</b>: Typically represented as h() and used to estimate the remaining distance cost from a given node to the goal.
+                The Manhattan distance is a common choice when movement is restricted to 4 straight directions, while the Euclidean distance is common
+                when movement is allowed in any direction (including diagonals)</li>
+            <li><b>Cost Function</b>: Generally represented as c() and used to quantify the cost of moving between nodes, which determines the best path to pursue.
+                Cost can be based on distance, time, the number of turns, or risk</li>
+            <li><b>Exploratory vs Greedy Algorithmic Strategy</b>: Describes what an algorithm prioritizes when generating a tree between a starting and ending point. Greedy algorithms tend to prioritize the path that results in the lowest cost while exploratory algorithms prioritize recording unknown areas of a map. Most path planning algorithms fall between the range of greedy and exploratory.</li>
+            <li><b>Offline vs online planning</b>: Offline planning computes the entire trajectory before the robot moves, whereas online planning updates the trajectory during execution based on live sensor information</li>
+            <li><b>Robustness</b>: The ability of a system to maintain performance and recover when disturbances or uncertainty occur. For example, if a robot is pushed, this refers to how well can it avoid falling or get back up</li>
+            <li><b>Open vs Closed Loop System</b>: Refers to whether or not a system updates based on feedback such as system disturbances like noise or sudden obstacles </li>
+            <li><b>Reactive Algorithms</b>: Typically part of online planning; reroutes or adjusts a system based on new information</li>
+            <li><b>Sampling vs Graph Based Algorithms</b>: Graph-based algorithms search a predefined discretization of a known map while sampling-based algorithms randomly sample an unknown space to build a tree or roadmap.</li>
+            <li><b>Real time vs Simulation</b>: Real time execution runs on a physical system and updates while sensing real information while a simulation runs in a computational environment. Simulations make testing faster, safer, and repeatable, but may not capture all real-world constraints</li>
         </ul>
     </div>
 
@@ -59,7 +67,7 @@
         <ul>
             <li><b>RRT*</b>:This algorithm stands for <strong>Optimal</strong> Rapidly Exploring Random Trees. It builds off of RRT which is
                             Rapidly Exploring Random Trees. This is a sampling-based algorithm that is more on the exploratory side. </li>
-            <li><b>D*Lite</b>:</li>
+            <li><b>D*Lite</b>: This is a graph-based algorithm that is more on the greedy side.</li>
         </ul>
         <img src="docs/Placeholder Image.jpg" alt="RRT*" width="500" height="333">
         <img src="docs/Placeholder Image.jpg" alt="D*Lite" width="500" height="333">
@@ -192,7 +200,7 @@
     <div class="panel">
         <ul>
             <li>(<b>Completed</b>) Implement the actual RRT code based on the pseudo code</li>
-                <li>(<b>In Progress</b>) Test RRT code</li>
+                <li>(<b>Completed</b>) Test RRT code</li>
                 <li>(<b>In Progress</b>) Implement the actual D*Lite code based on the pseudo code</li>
                 <li>(<b>In Progress</b>) Test D*Lite code</li>
             </ul>
