@@ -35,7 +35,7 @@
         and a goal point. This process is often used in both robotics applications and game development.
         In terms of robotics, path planning is used for autonomous navigation and obstacle aviodance.
         There are several concepts important to understanding path planning algorithms.</p>
-      <img src="docs/Placeholder Image.jpg" alt="Path Planning" width="500" height="333">
+      <img src="path_planning.png" alt="Path Planning" width="500" height="333">
         <ul>
             <li><b>Node/Vertex</b>: A connection point between mulitple paths</li>
             <li><b>Tree</b>: The set of nodes and paths that make up the final trajectory as well as the potential paths considered along the way</li>
@@ -63,7 +63,7 @@
         obstacle aviodance. Two algorithms are implemented and run from a file that plots each of the results.
         As a stretch goal, these algorithms will be implemented in ROS2 with a planning node for the algorithms
         and a control node for cmd velocities.</p>
-        <img src="docs/Placeholder Image.jpg" alt="System Overview" width="500" height="333">
+        <img src="Placeholder Image.jpg" alt="System Overview" width="500" height="333">
       <h2>Algorithms Investigated</h2>
         <ul>
             <li><b>RRT*</b>:This algorithm stands for <strong>Optimal</strong> Rapidly Exploring Random Trees. It builds off of RRT which is
@@ -73,8 +73,8 @@
                                algorithms. When the robot senses a new obstacle it updates its existing plan instead of replanning
                                from scratch unlike A*.</li>
         </ul>
-        <img src="docs/Placeholder Image.jpg" alt="RRT*" width="500" height="333">
-        <img src="docs/Placeholder Image.jpg" alt="D*Lite" width="500" height="333">
+        <img src="rrt_star.png" alt="RRT Star" width="500" height="333">
+        <img src="Placeholder Image.jpg" alt="D Star Lite" width="500" height="333">
     </div>
         <button class="accordion">Motivation</button>
     <div class="panel">
@@ -112,7 +112,7 @@
     </div>
 <h1>Demo</h1>
     <p>Coming soon</p>
-    <img src="docs/Placeholder Image.jpg" alt="Demo" width="500" height="333">
+    <img src="Placeholder Image.jpg" alt="Demo" width="500" height="333">
 <h1>Ethics</h1>
     <p>As with any engineering project, it is important to actively consider the ethics involved. I am keeping a list of ethics
         that I have considered so far and as I work through this project. I plan to update this list as applicable:</p>
@@ -274,6 +274,7 @@
                 <li><a href="https://erc-bpgc.github.io/handbook/automation/PathPlanners/Sampling_Based_Algorithms/RRT_Star/">About RRT*</a></li>
                 <li><a href="https://dibyendu-biswas.medium.com/d-d-lite-lpa-e7483779a7ca ">Comparing A* and LPA*</a></li>
                 <li><a href="https://arxiv.org/pdf/2505.13782">C*</a></li>
+                <li><a href="https://erc-bpgc.github.io/handbook/automation/PathPlanners/Introduction_to_Path_Planning_in_Robotics/intro/">Graph-based vs grid-based planning</a></li>
                 <li><a href="https://cdn.aaai.org/AAAI/2002/AAAI02-072.pdf">D*Lite</a></li>
                 <li><a href="https://theory.stanford.edu/~amitp/GameProgramming/Heuristics.html">Heuristics for Path Planning</a></li>
             </ul>
@@ -303,6 +304,8 @@
     <button class="accordion">Images</button>
     <div class="panel">
             <ul>
+                <li><a href="https://realitybytes.blog/2017/07/11/graph-based-path-planning-dijkstras-algorithm/">Path Planning</a></li>
+                <li><a href="https://erc-bpgc.github.io/handbook/automation/PathPlanners/Sampling_Based_Algorithms/RRT_Star/">RRT Star</a></li>
             </ul>
     </div>
 
