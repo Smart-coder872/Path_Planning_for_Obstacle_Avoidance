@@ -45,8 +45,7 @@
         and a goal point. This process is often used in both robotics applications and game development.
         In terms of robotics, path planning is used for autonomous navigation and obstacle aviodance.
         There are several concepts important to understanding path planning algorithms.</p>
-      <img src="path_planning.png" alt="Path Planning" class="image-right" width="500" height="433">
-        
+
       <ul>
             <li><b>Node/Vertex</b>: A connection point between mulitple paths</li>
             <li><b>Tree</b>: The set of nodes and paths that make up the final trajectory as well as the potential paths considered along the way</li>
@@ -66,6 +65,7 @@
             <li><b>Sampling vs Graph Based Algorithms</b>: Graph-based algorithms search a predefined discretization of a known map while sampling-based algorithms randomly sample an unknown space to build a tree or roadmap.</li>
             <li><b>Real time vs Simulation</b>: Real time execution runs on a physical system and updates while sensing real information while a simulation runs in a computational environment. Simulations make testing faster, safer, and repeatable, but may not capture all real-world constraints</li>
         </ul>
+        <img src="path_planning.png" alt="Path Planning" class="image-left" width="500" height="433">
     </div>
 
     <button class="accordion">About This Project</button>
@@ -76,15 +76,16 @@
         and a control node for cmd velocities.</p>
         <img src="planning_control_overview.jpg" alt="System Overview" width="1000" height="533">
       <h2>Algorithms Investigated</h2>
-        <img src="rrt_star.png" alt="RRT Star" class="image-right" width="500" height="333">
       <ul>
             <li><b>RRT*</b>:This algorithm stands for <strong>Optimal</strong> Rapidly Exploring Random Trees. It builds off of RRT which is
                             Rapidly Exploring Random Trees by recalculating the tree as new samples are added and estimating path cost more
                             accurately as it runs. This is a sampling-based algorithm that is more on the exploratory side. 
                         
             </li>
-        </ul>    
-        <img src="Placeholder Image.jpg" alt="D Star Lite" class="image-right" width="500" height="333">
+
+        </ul> 
+        <img src="rrt_star.png" alt="RRT Star" class="image-right" width="500" height="333">
+        
         <ul>
             <li><b>D*Lite</b>: This is an incremental graph-based algorithm. It searches backward from the goal unlike most graph-based
                                algorithms. When the robot senses a new obstacle it updates its existing plan instead of replanning
@@ -92,6 +93,7 @@
                             
             </li>
         </ul>
+        <img src="Placeholder Image.jpg" alt="D Star Lite" class="image-right" width="500" height="333">
     </div>
         <button class="accordion">Motivation</button>
     <div class="panel">
