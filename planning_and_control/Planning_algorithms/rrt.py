@@ -8,19 +8,20 @@ class RRT(object):
     """Creates an RRT search"""
     def __init__(self, side_len, num_obs, obstacle_props, start, end, nodes_list):
         """Initializes the search"""
-        self.side_len = side_len
+        self.side_len = side_len                      
 
+        #Fixed positions
         self.num_obs = num_obs                       # number of obstacles
         self.obstacle_props = obstacle_props      # generate obstacle list
-
-        self.start = start
-        self.end = end         # start and end points
-
-        self.nodes_list = nodes_list
+        self.start = start                          #starting position
+        self.end = end                              #final position
+        
+        #Lists
+        self.nodes_list = nodes_list                  
         self.segments_list = []                                     # list of node-to-node path segments
-
-        self.path_nodes, self.path_segments = [], []                # nodes/segments along the path
-                                                                    # from start to finish
+        self.path_nodes = []                                        # nodes/segments along the path
+        self.path_segments = []
+        
         self.find_path()                                                
 
     def find_closest(self, point):
@@ -72,6 +73,25 @@ class RRT(object):
 
         self.nodes_list.append([node_name, node, parent[0]])
         self.segments_list.append([parent[1], node])
+
+    def obstacle_check(self, point):
+        """
+        Checks whether a point is inside any of the obstacles.
+
+        ARGUMENTS
+            point           Point to check; tuple
+
+        OUTPUT
+            collision       Collision condition; boolean (true if collision exists)
+        """
+
+        for _, props in enumerate(self.obstacle_props):
+            if calc_distance(point, props[0]) <= props[1]:
+                return True
+            else:
+                pass
+
+        return False
 
     def path_check(self, point):
         """
@@ -130,3 +150,20 @@ class RRT(object):
                 self.path_nodes.insert(0, j[1])
                 self.path_segments.insert(0, (j[1], current[1]))
                 current = j
+    
+    def build_tree(self, max_iter=20000, callback=None): #TODO: justify modifications from original gen_tree() function
+        # Builds each node individually
+        for _ in range(max_iter):
+            self.gen_node()
+            if callback:                          # NEW
+                callback(self)
+            if not self.path_check(self.nodes_list[-1][1]):
+                break
+        else:
+            raise RuntimeError("RRT failed to reach the goal")
+
+        self.gen_end_seg()
+        self.nodes_list.append(["q{}".format(len(self.nodes_list)), self.end,
+                                self.nodes_list[-1][0]])
+        self.find_path()
+        return self.path_nodes
