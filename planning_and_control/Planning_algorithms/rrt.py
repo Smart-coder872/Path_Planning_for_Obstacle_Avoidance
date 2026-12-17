@@ -79,41 +79,6 @@ class RRT(object):
 
         return False
 
-    def path_check(self, point):
-        """Check whether the straight line to the goal is blocked.
-
-        Args:
-            point: Start of the line segment as (x, y).
-
-        Returns:
-            True if any obstacle blocks the segment, else False.
-        """
-        # One collision flag per obstacle.
-        path_collisions = []
-
-        for obs in self.obstacle_props:
-            too_close, between = False, False
-
-            # r_u locates the obstacle center's projection along the
-            # segment; d_obs is its perpendicular distance to the line.
-            r_u, d_obs = point_to_line(point, self.end, obs[0])
-
-            # The projection falls within the segment's endpoints.
-            if 0 <= r_u <= 1:
-                between = True
-
-            # The line passes within one radius of the center.
-            if d_obs <= obs[1]:
-                too_close = True
-
-            # Both conditions are needed for the segment to be blocked.
-            if between and too_close:
-                path_collisions.append(True)
-            else:
-                path_collisions.append(False)
-
-        return any(path_collisions)
-
     def gen_node(self):
         """Grow the tree by one collision-free node.
 
@@ -170,7 +135,41 @@ class RRT(object):
                 self.path_segments.insert(0, (j[1], current[1]))
                 current = j
 
+    def path_check(self, point):
+        """Check whether the straight line to the goal is blocked.
 
+        Args:
+            point: Start of the line segment as (x, y).
+
+        Returns:
+            True if any obstacle blocks the segment, else False.
+        """
+        # One collision flag per obstacle.
+        path_collisions = []
+
+        for obs in self.obstacle_props:
+            too_close, between = False, False
+
+            # r_u locates the obstacle center's projection along the
+            # segment; d_obs is its perpendicular distance to the line.
+            r_u, d_obs = point_to_line(point, self.end, obs[0])
+
+            # The projection falls within the segment's endpoints.
+            if 0 <= r_u <= 1:
+                between = True
+
+            # The line passes within one radius of the center.
+            if d_obs <= obs[1]:
+                too_close = True
+
+            # Both conditions are needed for the segment to be blocked.
+            if between and too_close:
+                path_collisions.append(True)
+            else:
+                path_collisions.append(False)
+
+        return any(path_collisions)
+    
     def gen_tree(self, max_iter=20000, callback=None):
         """Grow the tree one node at a time until the goal is visible, then trace the path.
 
@@ -200,5 +199,5 @@ class RRT(object):
         self.gen_end_seg()
         self.nodes_list.append(["q{}".format(len(self.nodes_list)), self.end,
                                 self.nodes_list[-1][0]])
-        self.find_path()
+        #self.find_path()
         return self.path_nodes
