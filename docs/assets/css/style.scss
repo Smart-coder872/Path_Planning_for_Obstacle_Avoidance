@@ -2,3 +2,12 @@
 ---
 
 @import 'jekyll-theme-architect';
+
+header h1 {
+  font-size: 48px;
+  overflow-wrap: break-word;
+}
+
+#sidebar p:last-child {
+  display: none;
+}
