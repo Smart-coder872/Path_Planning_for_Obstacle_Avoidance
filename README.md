@@ -2,12 +2,12 @@
 This code can be executed by running simulator.py.
 
 # Implementation
-## Helper Functions.py**
+## Helper Functions.py
 This was mainly to improve the code more readablility and modularity by letting both path planning algorithms share the same functions. Unfortunately, I did not have time to fully implement this. In retrospect, I would probably have finished both planners first and then moved their shared functions into a helper file, which would have made combining them easier. The functions I did separate from RRTStar are below:
 - **calc_distance()**: Computes the distance between to points to later calculate closest node to goal and check for obstacle collisions
 - **point_to_line** Connects the dots; estimates a line between two points
 
-## DStarLite.py**
+## DStarLite.py
 This implementation is based off of the pseudocode from this paper (https://cdn.aaai.org/AAAI/2002/AAAI02-072.pdf). Below is a picture of the pseudocode:
 
 ![Pseudocode from DStarLite Paper](dstarmath.png)
@@ -39,7 +39,7 @@ This implementation is based off of the pseudocode from this paper (https://cdn.
 ### Additions
 - **neighbors()**: The pseudocode assumes each cell's neighbors are already known. This function generates them for an 8-connected grid.
 
-## RRT.py**
+## RRT.py
 This implementation is adapted from this repo (https://github.com/comprobo25/recitation_examples/blob/main/path_planning/rrt-star.ipynb) from the CompRobo 2025 recitation materials. 
 ### Variables
 - **self.side_len**: Number of cells along each side of the square grid
