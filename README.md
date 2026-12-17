@@ -8,7 +8,8 @@ This was mainly to improve the code more readablility and modularity by letting 
 - **point_to_line** Connects the dots; estimates a line between two points
 
 ## DStarLite.py**
-This implementation is based off of the pseudocode from this paper (https://cdn.aaai.org/AAAI/2002/AAAI02-072.pdf). Below is a picture of the pseudocode. 
+This implementation is based off of the pseudocode from this paper (https://cdn.aaai.org/AAAI/2002/AAAI02-072.pdf). Below is a picture of the pseudocode:
+![Pseudocode from DStarLite Paper](dstarmath.png)
 ### Variables
 - **self.side_len**: Number of cells along each side of the square grid
 - **self.s_start**: The robot's current cell as (x, y); begins at the start and updates as the robot moves
