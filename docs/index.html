@@ -26,15 +26,7 @@
   overflow: hidden;
 }
 
-.image-left {
-  float: left;
-  margin-right: 15px;
-}
 
-.image-right {
-  float: left;
-  margin-left: 15px;
-}
 </style>
 </head>
 <body>
@@ -65,7 +57,7 @@
             <li><b>Sampling vs Graph Based Algorithms</b>: Graph-based algorithms search a predefined discretization of a known map while sampling-based algorithms randomly sample an unknown space to build a tree or roadmap.</li>
             <li><b>Real time vs Simulation</b>: Real time execution runs on a physical system and updates while sensing real information while a simulation runs in a computational environment. Simulations make testing faster, safer, and repeatable, but may not capture all real-world constraints</li>
         </ul>
-        <img src="path_planning.png" alt="Path Planning" class="image-left" width="500" height="433">
+        <img src="path_planning.png" alt="Path Planning" width="500" height="633">
     </div>
 
     <button class="accordion">About This Project</button>
@@ -74,7 +66,7 @@
         obstacle aviodance. Two algorithms are implemented and run from a file that plots each of the results.
         As a stretch goal, these algorithms will be implemented in ROS2 with a planning node for the algorithms
         and a control node for cmd velocities.</p>
-        <img src="planning_control_overview.jpg" alt="System Overview" width="1000" height="533">
+        <img src="planning_control_overview.jpg" alt="System Overview" width="1000" height="633">
       <h2>Algorithms Investigated</h2>
       <ul>
             <li><b>RRT*</b>:This algorithm stands for <strong>Optimal</strong> Rapidly Exploring Random Trees. It builds off of RRT which is
@@ -84,7 +76,7 @@
             </li>
 
         </ul> 
-        <img src="rrt_star.png" alt="RRT Star" class="image-right" width="500" height="333">
+        <img src="rrt_star.png" alt="RRT Star" width="500" height="333">
         
         <ul>
             <li><b>D*Lite</b>: This is an incremental graph-based algorithm. It searches backward from the goal unlike most graph-based
@@ -93,7 +85,7 @@
                             
             </li>
         </ul>
-        <img src="Placeholder Image.jpg" alt="D Star Lite" class="image-right" width="500" height="333">
+        <img src="Placeholder Image.jpg" alt="D Star Lite" width="500" height="333">
     </div>
     <button class="accordion">Motivation</button>
     <div class="panel">
@@ -130,7 +122,7 @@
             </ul>
     </div>
 <h1>Demo</h1>
-    <p>Coming soon</p>
+    <p>The github repo can be found <a href="https://github.com/Smart-coder872/Path_Planning_for_Obstacle_Avoidance">here</a> which includes the code as well as details about the design decisions.</p>
     <img src="Placeholder Image.jpg" alt="Demo" width="500" height="333">
 <h1>Ethics</h1>
     <p>As with any engineering project, it is important to actively consider the ethics involved. I am keeping a list of ethics
@@ -245,7 +237,7 @@
         <ul>
             <li>(<b>Completed</b>) Implement the actual RRT code based on the pseudo code</li>
                 <li>(<b>Completed</b>) Test RRT code</li>
-                <li>(<b>In Progress</b>) Implement the actual D*Lite code based on the pseudo code</li>
+                <li>(<b>Completed</b>) Implement the actual D*Lite code based on the pseudo code</li>
                 <li>(<b>In Progress</b>) Test D*Lite code</li>
             </ul>
     </div>
