@@ -1,6 +1,7 @@
-<html>
-<head>
-<title>Path Planning</title>
+---
+layout: default
+title: Path Planning
+---
 <style>
 .accordion {
   background-color: #eee;
@@ -16,7 +17,7 @@
 }
 
 .active, .accordion:hover {
-  background-color: #ccc; 
+  background-color: #ccc;
 }
 
 .panel {
@@ -25,11 +26,8 @@
   background-color: white;
   overflow: hidden;
 }
-
-
 </style>
-</head>
-<body>
+
 <h1>Overview</h1>
     <button class="accordion">What is Path Planning?</button>
     <div class="panel">
@@ -85,7 +83,7 @@
                             
             </li>
         </ul>
-        <img src="Placeholder Image.jpg" alt="D Star Lite" width="500" height="333">
+        <img src="dstarlite.png" alt="D Star Lite" width="500" height="333">
     </div>
     <button class="accordion">Motivation</button>
     <div class="panel">
@@ -122,13 +120,8 @@
             </ul>
     </div>
 <h1>Demo</h1>
-    <p>The github repo can be found <a href="https://github.com/Smart-coder872/Path_Planning_for_Obstacle_Avoidance">here</a> which includes the code as well as details about the design decisions.</p>
-    <img src="Placeholder Image.jpg" alt="Demo" width="500" height="333">
-<h1>Ethics</h1>
-    <p>As with any engineering project, it is important to actively consider the ethics involved. I am keeping a list of ethics
-        that I have considered so far and as I work through this project. I plan to update this list as applicable:</p>
-    <ul>
-        <li><b>Prioritize Safety</b>: Given my current experience with obstacle avoidance, I will use objects as obstacles for any initial
+    <p>The github repo can be found <a href="https://github.com/Smart-coder872/Path_Planning_for_Obstacle_Avoidance">here</a> which includes the code as well as details about the design decisions.
+        The image below is an example of the result of both path planners. Everytime simulator.py is run, obstacles are generated at random positions. 
         hardware testing. Before considering tests involving people as obstacles, I will consult more experienced individuals to assess whether
         my implementation is ready and what precautions would be necessary.</li>
         <li><b>Privacy Protection</b>: I will avoid capturing images or video of other people during testing. If I accidentally record someone,
